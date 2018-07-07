@@ -38,5 +38,11 @@ Once you click the `Deploy App` button, you'll see a page like this :
 
 Click the `View App` button. This will open your hosted app, it will show some errors as we haven't finished the setup yet. Copy the URL of that opened app. You need this url to setup the rest of the slack app. We will refer to this as **_YOUR_HEROKU_URL_** from now on.
 We now need to get access token and client id from slack and imgur respectively and configure it on our Heroku app.
-
- 
+# Imgur setup
+## Create an Imgur Application
+Login to your imgur account and then [click this link](https://api.imgur.com/oauth2/addclient) to add an imgur application. Choose Application without callback url and fill up the fields. 
+## Get your Imgur Client ID
+After you've done the previous step, you'll see a page like this:
+![](https://screenshotscdn.firefoxusercontent.com/images/cc138768-fcb2-43cf-ac81-d923d7ad4a81.png)
+The text underlined in the picture is the client ID we need. This ID will from now on will be referred to as **_YOUR_IMGUR_CLIENT_ID_**
+We are now done with the imgur part, let's continue configuring our slack app.
