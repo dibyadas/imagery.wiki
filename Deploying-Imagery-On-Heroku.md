@@ -46,3 +46,24 @@ After you've done the previous step, you'll see a page like this:
 ![](https://screenshotscdn.firefoxusercontent.com/images/cc138768-fcb2-43cf-ac81-d923d7ad4a81.png)
 The text underlined in the picture is the client ID we need. This ID will from now on will be referred to as **_YOUR_IMGUR_CLIENT_ID_**
 We are now done with the imgur part, let's continue configuring our slack app.
+# Final Slack Configuration
+This involves getting authentication token from slack and configuring slack app with permissions and correct urls.
+## Configure Permission and URLs
+Login to your slack workspace and then [click this link](https://api.slack.com/apps/) to go to `Your Apps` page. You'll see a page like this : 
+![](https://screenshotscdn.firefoxusercontent.com/images/fde2c98f-d44a-430e-bf49-7db09d11eea4.png)
+
+Click `Imagery` (or the name you chose for your slack application.). This will take you to the configuration page of imagery slack app.
+In this new page, we have to configure `Interactive Components`, `OAuth & Permissions` and `Event Subscriptions`.
+### 1.Configuring Interactive components
+Click `Interactive Components` on the left panel. Configure it like the image below.
+![](https://screenshotscdn.firefoxusercontent.com/images/f16fb1a5-ff4b-47bc-ad75-c7906b1374d5.png)
+**_YOUR_HEROKU_URL_** is the url of your heroku imagery app discussed in the first part of this guide.
+### 2.Configuring Permissions
+Click `OAuth & Permissions`. You'll see a page like this : 
+![](https://screenshotscdn.firefoxusercontent.com/images/e25c5c22-29fb-4cdb-a4da-cfc1bfb2c1a3.png)
+
+Note down the underlined string in the picture as it'll be needed later, this string will be referred to as **_YOUR_SLACK_TOKEN_** . Add permissions given in the image(under the `Scopes` part) by searching. These permissions are necessary for imagery to function.
+### 3. Configure Event Subscriptions
+Click `Event Subsriptions`. And configure as shown in the image below : 
+![](https://screenshotscdn.firefoxusercontent.com/images/e3ecfaeb-b4d2-490f-8bd2-412ce6e2cf8b.png)
+
