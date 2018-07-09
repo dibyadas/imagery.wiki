@@ -67,3 +67,10 @@ Note down the underlined string in the picture as it'll be needed later, this st
 Click `Event Subsriptions`. And configure as shown in the image below : 
 ![](https://screenshotscdn.firefoxusercontent.com/images/e3ecfaeb-b4d2-490f-8bd2-412ce6e2cf8b.png)
 
+# Final Heroku Configuration
+This step involves configuring config variables in Heroku. Login to Heroku, click your app name on dashboard and click settings. Click `Reveal config varables` and configure as shown : 
+![](https://screenshotscdn.firefoxusercontent.com/images/c4f99021-b4d0-4f4d-8fb9-76b824a934cc.png)
+Where **_YOUR_SLACK_TOKEN_** and **_YOUR_IMGUR_CLIENT_ID_** are strings discussed earlier.
+
+# Test your installation
+If everything have been configured correctly, your setup is now complete. Upload an image to your slack workspace and imagery will ask you weather it is to be uploaded to Imgur or not.
